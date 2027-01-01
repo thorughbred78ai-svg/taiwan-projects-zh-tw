@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>專案管理（非官方台灣繁體中文版）</title>
+  <meta name="description" content="非官方台灣繁體中文版專案管理：看板、時間軸與里程碑，在自己的 Puter 雲端進行輕量專案管理。" />
+  <meta name="theme-color" content="#8833eb" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="專案管理" />
+  <!-- Every icon here is generated from icon.png by scripts/build-icons.sh. -->
+  <link rel="icon" href="./favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" type="image/png" href="./favicon-16.png" sizes="16x16" />
+  <link rel="icon" type="image/png" href="./favicon-32.png" sizes="32x32" />
+  <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <script>
+    // Apply saved theme before first paint to avoid a flash.
+    (() => {
+      try {
+        const t = localStorage.getItem('pm:theme');
+        if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t;
+      } catch {}
+    })();
+  </script>
+  <!-- defer keeps the SDK ahead of the module script below (same in-order
+       queue) without parser-blocking first paint. -->
+  <script src="https://js.puter.com/v2/" defer></script>
+  <script type="module" crossorigin src="./assets/index-YhaO9So6.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-COgpuHSM.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <div class="boot-splash" aria-hidden="true">
+      <img src="./icon-192.png" width="52" height="52" alt="" />
+    </div>
+  </div>
+  <footer style="position:fixed;bottom:0;left:50%;transform:translateX(-50%);z-index:9999;background:rgba(20,20,20,.85);color:#fff;font-size:12px;line-height:22px;padding:0 10px;border-radius:8px 8px 0 0;text-align:center;pointer-events:none;white-space:nowrap">非官方台灣繁體中文版 · MIT · 與 Puter Technologies Inc. 無隸屬</footer>
+</body>
+</html>
